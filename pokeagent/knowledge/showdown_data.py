@@ -166,6 +166,7 @@ class ShowdownData:
             ("moves", "zh_moves"),
             ("pokedex", "zh_pokedex"),
             ("abilities", "zh_abilities"),
+            ("items", "zh_items"),
         ):
             index: dict[str, str] = {}
             for key, entry in _load_optional(base_dir, json_name).items():

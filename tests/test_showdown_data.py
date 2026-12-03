@@ -77,6 +77,8 @@ def test_chinese_name_resolution():
     assert sd.species("玛狃拉")["name"] == "Weavile"
     assert sd.move("喷射火焰")["name"] == "Flamethrower"
     assert sd.move("近身战")["name"] == "Close Combat"
+    assert sd.item("吃剩的东西")["name"] == "Leftovers"
+    assert sd.item("讲究围巾")["name"] == "Choice Scarf"
     # homophone typo: 大纽拉 (wrong 纽) must still resolve via char-overlap
     assert sd.species("大纽拉")["name"] == "Sneasler"
     assert sd.tier("大纽拉") == "Uber"
