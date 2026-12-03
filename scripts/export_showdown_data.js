@@ -64,12 +64,13 @@ const BASE_TABLES = {
 	text_moves: ['MovesText', 'text/moves.js'],
 	text_pokedex: ['PokedexText', 'text/pokedex.js'],
 	abilities: ['Abilities', 'abilities.js'],
-	// zh-cn ability files carry the official Chinese name only (no desc);
-	// descriptions come from the EN text table
+	// zh-cn text tables carry official Chinese names only (desc/shortDesc are
+	// null upstream); descriptions come from the EN text tables
 	text_abilities: ['AbilitiesText', 'text/abilities.js'],
 	zh_pokedex: ['PokedexText', 'text/zh-cn/pokedex.js'],
 	zh_moves: ['MovesText', 'text/zh-cn/moves.js'],
 	zh_abilities: ['AbilitiesText', 'text/zh-cn/abilities.js'],
+	zh_items: ['ItemsText', 'text/zh-cn/items.js'],
 };
 
 // mod override table -> compiled module (relative to dist/data/mods/<mod>/)
